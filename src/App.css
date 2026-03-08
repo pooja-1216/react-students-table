@@ -1,38 +1,132 @@
-.App {
-  text-align: center;
+/* Page */
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background:#f4f6f9;
+margin:0;
+padding:30px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Title */
+
+h1{
+text-align:center;
+color:#333;
+margin-bottom:25px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Form */
+
+form{
+background:#ffffff;
+padding:20px;
+border-radius:8px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+margin-bottom:30px;
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+justify-content:center;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Inputs */
+
+input{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+width:200px;
+font-size:14px;
 }
 
-.App-link {
-  color: #61dafb;
+input:focus{
+outline:none;
+border-color:#007bff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Submit Button */
+
+form button{
+background:#007bff;
+color:white;
+border:none;
+padding:10px 16px;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+
+form button:hover{
+background:#0056b3;
+}
+
+/* Table */
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+border-radius:8px;
+overflow:hidden;
+}
+
+/* Table header */
+
+th{
+background:#007bff;
+color:white;
+padding:12px;
+text-align:left;
+font-size:15px;
+}
+
+/* Table rows */
+
+td{
+padding:12px;
+border-bottom:1px solid #ddd;
+}
+
+/* Zebra striping */
+
+tr:nth-child(even){
+background:#f9f9f9;
+}
+
+/* Hover row */
+
+tr:hover{
+background:#f1f1f1;
+}
+
+/* Buttons */
+
+.editBtn{
+background:#28a745;
+color:white;
+border:none;
+padding:6px 12px;
+border-radius:4px;
+cursor:pointer;
+margin-right:8px;
+font-size:13px;
+}
+
+.editBtn:hover{
+background:#218838;
+}
+
+.deleteBtn{
+background:#dc3545;
+color:white;
+border:none;
+padding:6px 12px;
+border-radius:4px;
+cursor:pointer;
+font-size:13px;
+}
+
+.deleteBtn:hover{
+background:#c82333;
 }
