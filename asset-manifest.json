@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-students-table/static/css/main.2612e35e.css",
+    "main.js": "/react-students-table/static/js/main.c0be149e.js",
+    "static/js/488.43443ef4.chunk.js": "/react-students-table/static/js/488.43443ef4.chunk.js",
+    "index.html": "/react-students-table/index.html",
+    "main.2612e35e.css.map": "/react-students-table/static/css/main.2612e35e.css.map",
+    "main.c0be149e.js.map": "/react-students-table/static/js/main.c0be149e.js.map",
+    "488.43443ef4.chunk.js.map": "/react-students-table/static/js/488.43443ef4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2612e35e.css",
+    "static/js/main.c0be149e.js"
+  ]
+}
